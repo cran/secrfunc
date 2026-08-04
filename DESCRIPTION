@@ -1,8 +1,8 @@
 Package: secrfunc
 Type: Package
 Title: Helper Functions for Package 'secr'
-Version: 1.0.0
-Date: 2025-11-26
+Version: 1.1.4
+Date: 2026-08-02
 Description: Functions are provided for internal use by the spatial 
   capture-recapture package 'secr' (from version 5.4.0). The idea is to speed up 
   the installation of 'secr', and possibly reduce its size. Initially the functions 
@@ -25,10 +25,10 @@ SystemRequirements: GNU make
 URL: https://www.otago.ac.nz/density/
 Encoding: UTF-8
 NeedsCompilation: yes
-Packaged: 2025-11-25 23:57:24 UTC; murra
+Packaged: 2026-08-02 04:23:29 UTC; murra
 Author: Murray Efford [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-5231-5184>),
   Philipp Jund [ctb] ((faster transect search and spacing))
 Maintainer: Murray Efford <murray.efford@otago.ac.nz>
 Repository: CRAN
-Date/Publication: 2025-12-01 14:50:02 UTC
+Date/Publication: 2026-08-04 07:30:02 UTC
